@@ -77,7 +77,7 @@ anyhow = "1.0.105"
 
 # mimalloc
 # Replaces musl malloc since it is very slow
-mimalloc = { version = "0.1.52", optional = true }
+mimalloc = { version = "3.7.3", optional = true }
 
 [dev-dependencies]
 # Mocking APIs
