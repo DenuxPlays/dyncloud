@@ -73,7 +73,7 @@ reqwest = { version = "0.13.6", features = [
 
 # Error handling
 thiserror = "2.0.32"
-anyhow = "1.0.106"
+anyhow = "1.0.107"
 
 # mimalloc
 # Replaces musl malloc since it is very slow
